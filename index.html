@@ -492,6 +492,7 @@ h1 {
 .free b{display:block;font:400 24px/1.15 var(--f-accent);color:var(--wine)}
 .free small{display:block;margin-top:4px;font-size:15px;line-height:1.35;color:var(--on-sky)}
 @media(min-width:760px){.free{padding:22px 30px;gap:22px}.free-ic{width:68px;height:68px;font-size:34px}.free b{font-size:32px}.free small{font-size:17px}}
+.plan-img{display:block;width:100%;height:230px;object-fit:cover;object-position:50% 36%;border-radius:18px;margin-bottom:14px}
 .plan small { font-size: 13.5px; line-height: 1.35; color: var(--mist); }
 .plan .price b { font: 600 24px/1.15 var(--f-head); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .plan .eur { font: 600 20px/1.15 var(--f-head); font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--sky); }
@@ -647,7 +648,7 @@ h1 {
   .safe { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
   .safe li:nth-last-child(2) { border-bottom: 1px solid var(--line); }
   .fit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+  .plans { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
   .more .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hibiscus-final { width: 260px; right: 0; top: -60px; }
 }
@@ -961,8 +962,10 @@ a.cal-e:hover{transform:translateY(-2px)}.cal-e.past{opacity:.55;filter:saturate
         </li>
         <li class="plan best puffy">
           <span class="tag" lang="en">For two</span>
+          <img class="plan-img" src="assets/besties.webp" width="720" height="1280" loading="lazy" alt="Две подруги в аэропорту собираются в путешествие вместе" data-alt-en="Two best friends at the airport, about to travel together">
           <span class="name"><b><span data-i18n="t82">Besties</span></b><small><span data-i18n="t83">для двух подруг · автопродление каждый месяц</span></small></span>
           <span class="price"><b>9 700 ₽</b><span class="eur">€97</span><small><span data-i18n="t84">в месяц на двоих</span></small></span>
+          <span class="save"><span data-i18n="t85">Тариф «3 месяца» для двоих: 7 900 ₽ / €79 в месяц</span></span>
         </li>
       </ul>
 
